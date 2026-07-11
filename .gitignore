@@ -4,5 +4,5 @@ __pycache__/
 .env
 .DS_Store
 
-models/
 *.pkl
+models/*.pkl
